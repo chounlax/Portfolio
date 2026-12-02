@@ -5,14 +5,14 @@ import { asset, routes } from './urls.js'
 export const profile = {
   firstName: 'Sean',
   lastName: 'Thompson',
-  title: 'Développeur Web & Mobile',
+  title: 'Développeur web · orienté sécurité',
   role: 'Étudiant BTS SIO',
-  availability: "Recherche une alternance en bac+3 (rentrée 2027)",
-  status: 'RECHERCHE_ALTERNANCE_BAC3',
+  availability: "Recherche une alternance en cybersécurité (bac+3, rentrée 2027)",
+  status: 'RECHERCHE_ALTERNANCE_CYBER',
   summary: [
     "Actuellement étudiant dans l'informatique, je suis doté d'une excellente attention aux détails et disponible pour travailler de manière flexible, y compris à distance.",
-    "En BTS SIO, je conçois des sites web et des applications mobiles : de la modélisation des données jusqu'à l'API qui fait communiquer le tout.",
-    "J'aime comprendre comment les choses fonctionnent, travailler en équipe et livrer un travail propre et soigné.",
+    "En BTS SIO, je développe des sites web et des applications mobiles, et je m'oriente vers la cybersécurité défensive.",
+    "Ce que j'aime : comprendre comment une attaque fonctionne, la reproduire sur un environnement de test, puis mettre en place la protection dans l'application, la base de données ou le site.",
   ],
   photo: asset('portrait.png'),
   cv: asset('cv-sean-thompson.pdf'),
@@ -21,13 +21,13 @@ export const profile = {
 }
 
 // Petites étiquettes affichées sous le nom, dans l'en-tête
-export const heroTags = ['PHP', 'Symfony', 'Flutter', 'Dart', 'SQL', 'Python']
+export const heroTags = ['Sécurité web', 'Symfony', 'PHP', 'JWT', 'GPG', 'SQL']
 
 // Chiffres clés de la section « À propos »
 export const stats = [
   { value: '2', label: 'Stages réalisés' },
   { value: '14', label: 'Technologies' },
-  { value: '2027', label: "Rentrée de mon bac+3 en alternance" },
+  { value: '2027', label: "Rentrée de mon bac+3 en alternance cyber" },
 ]
 
 // Savoir-être, présentés comme une façon de travailler
@@ -39,6 +39,7 @@ export const principles = [
 ]
 
 export const skillGroups = [
+  { title: 'Sécurité', icon: 'shield', items: ['CSRF', 'JWT', 'Gestion des accès', 'Chiffrement GPG'] },
   { title: 'Développement web', icon: 'code', items: ['HTML', 'CSS', 'PHP', 'Symfony', 'SQL'] },
   { title: 'Mobile & langages', icon: 'mobile', items: ['Flutter', 'Dart', 'Python'] },
   { title: 'Outils', icon: 'tool', items: ['Git', 'GitHub', 'Bash', 'VS Code'] },
@@ -72,18 +73,6 @@ export const experiences = [
 
 export const projects = [
   {
-    title: 'Wheello',
-    subtitle: 'Stage chez Habitat Insertion — 2026',
-    text: "Application métier réalisée en équipe pour l'association Habitat Insertion afin de gérer sa flotte de véhicules. Elle réunit un back-office Symfony, une API sécurisée par JWT et une application mobile Flutter pour les salariés sur le terrain.",
-    tags: ['Symfony', 'Flutter', 'Dart', 'API REST', 'JWT', 'Tests'],
-    category: 'WEB · MOBILE',
-    cover: asset('projects/wheello/cover.webp'),
-    // couleur du projet (carte de l'accueil) : [accent, fond clair]
-    color: ['#2152d9', '#e6edfc'],
-    // Page dédiée au projet (contenu dans l'objet `wheello` plus bas)
-    page: routes.wheello,
-  },
-  {
     title: 'Cyber 1',
     subtitle: 'Cybersécurité — BTS SIO',
     text: "Sauvegarde automatisée et sécurisée d'une base MariaDB d'un serveur A vers un serveur B : chiffrement GPG, empreinte SHA-256, transfert SFTP chaque nuit et vérification d'intégrité.",
@@ -115,6 +104,18 @@ export const projects = [
     cover: asset('projects/cyber3/cover.webp'),
     // Pour l'instant, la carte ouvre directement le diaporama de l'oral (fichier HTML autonome)
     page: asset('projects/cyber3/diaporama.html'),
+  },
+  {
+    title: 'Wheello',
+    subtitle: 'Stage chez Habitat Insertion — 2026',
+    text: "Application métier réalisée en équipe pour l'association Habitat Insertion afin de gérer sa flotte de véhicules. Elle réunit un back-office Symfony, une API sécurisée par JWT et une application mobile Flutter pour les salariés sur le terrain.",
+    tags: ['Symfony', 'Flutter', 'Dart', 'API REST', 'JWT', 'Tests'],
+    category: 'WEB · MOBILE',
+    cover: asset('projects/wheello/cover.webp'),
+    // couleur du projet (carte de l'accueil) : [accent, fond clair]
+    color: ['#2152d9', '#e6edfc'],
+    // Page dédiée au projet (contenu dans l'objet `wheello` plus bas)
+    page: routes.wheello,
   },
   {
     title: 'Ce portfolio',

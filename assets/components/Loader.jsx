@@ -64,7 +64,7 @@ export default function Loader({ onEnter }) {
         ))}
       </div>
 
-      <p className="loader__meta loader__meta--bl">DEVELOPPEUR_WEB.EXE</p>
+      <p className="loader__meta loader__meta--bl">SECURITE_WEB.EXE</p>
       <p className="loader__percent" aria-live="polite">
         {percent}
         <small>%</small>
